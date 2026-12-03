@@ -1,0 +1,23 @@
+command_id: 7E0.0132
+test_cases:
+- expected_values:
+    EVAP_VP: 0.0375
+  response: '7E80441320096'
+- expected_values:
+    EVAP_VP: 0.04625
+  response: 7E804413200B9
+- expected_values:
+    EVAP_VP: 0.07625
+  response: '7E80441320131'
+- expected_values:
+    EVAP_VP: 0.093
+  response: '7E80441320174'
+- expected_values:
+    EVAP_VP: -0.2975
+  response: 7E8044132FB5A
+- expected_values:
+    EVAP_VP: -0.194
+  response: 7E8044132FCF8
+- expected_values:
+    EVAP_VP: -0.189
+  response: 7E8044132FD0C

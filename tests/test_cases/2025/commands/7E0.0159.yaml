@@ -1,0 +1,20 @@
+command_id: 7E0.0159
+test_cases:
+- expected_values:
+    FRP_ABS: 6950
+  response: 7E804415902B7
+- expected_values:
+    FRP_ABS: 7400
+  response: 7E804415902E4
+- expected_values:
+    FRP_ABS: 7570
+  response: 7E804415902F5
+- expected_values:
+    FRP_ABS: 8080
+  response: '7E80441590328'
+- expected_values:
+    FRP_ABS: 8700
+  response: '7E80441590366'
+- expected_values:
+    FRP_ABS: 8750
+  response: 7E8044159036B

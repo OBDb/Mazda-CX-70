@@ -1,0 +1,38 @@
+command_id: 7E0.0167
+test_cases:
+- expected_values:
+    ECT_1: 75
+    ECT_1_SUP: 1
+    ECT_2: 49
+    ECT_2_SUP: 1
+  response: '7E8054167037359'
+- expected_values:
+    ECT_1: 77
+    ECT_1_SUP: 1
+    ECT_2: 49
+    ECT_2_SUP: 1
+  response: '7E8054167037559'
+- expected_values:
+    ECT_1: 80
+    ECT_1_SUP: 1
+    ECT_2: 50
+    ECT_2_SUP: 1
+  response: 7E805416703785A
+- expected_values:
+    ECT_1: 87
+    ECT_1_SUP: 1
+    ECT_2: 53
+    ECT_2_SUP: 1
+  response: 7E8054167037F5D
+- expected_values:
+    ECT_1: 88
+    ECT_1_SUP: 1
+    ECT_2: 53
+    ECT_2_SUP: 1
+  response: 7E805416703805D
+- expected_values:
+    ECT_1: 88
+    ECT_1_SUP: 1
+    ECT_2: 54
+    ECT_2_SUP: 1
+  response: 7E805416703805E

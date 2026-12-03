@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F42F
+test_cases:
+- expected_values:
+    CX70_FLI: 14.11765
+  response: 7E80462F42F24
+- expected_values:
+    CX70_FLI: 92.54902
+  response: 7E80462F42FEC

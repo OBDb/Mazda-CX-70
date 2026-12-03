@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2203E8
+test_cases:
+- expected_values:
+    CX70_OAR: -1
+  response: 7E8056203E8ADAD
+- expected_values:
+    CX70_OAR: -1
+  response: 7E8056203E8B9FB
+- expected_values:
+    CX70_OAR: -0.96808
+  response: 7E8056203E8C20B
+- expected_values:
+    CX70_OAR: -0.45837
+  response: 7E8056203E8E2AA

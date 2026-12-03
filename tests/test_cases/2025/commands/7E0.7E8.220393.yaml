@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220393
+test_cases:
+- expected_values:
+    CX70_AC_P: 51.92351
+  response: 7E80562039300B3
+- expected_values:
+    CX70_AC_P: 73.96925
+  response: 7E80562039300FF
+- expected_values:
+    CX70_AC_P: 74.83948
+  response: '7E8056203930102'
+- expected_values:
+    CX70_AC_P: 306.02965
+  response: 7E805620393041F

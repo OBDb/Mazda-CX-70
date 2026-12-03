@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F43C
+test_cases:
+- expected_values:
+    CX70_CAT_TEMP: 1.2
+  response: 7E80562F43C019C
+- expected_values:
+    CX70_CAT_TEMP: 369.5
+  response: 7E80562F43C0FFF
+- expected_values:
+    CX70_CAT_TEMP: 472.1
+  response: 7E80562F43C1401
+- expected_values:
+    CX70_CAT_TEMP: 602
+  response: 7E80562F43C1914

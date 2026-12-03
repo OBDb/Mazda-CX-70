@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22091A
+test_cases:
+- expected_values:
+    CX70_ETC_DSD_DEG: 0.83398
+  response: 7E80562091A01AB
+- expected_values:
+    CX70_ETC_DSD_DEG: 4
+  response: 7E80562091A0800
+- expected_values:
+    CX70_ETC_DSD_DEG: 9.99805
+  response: 7E80562091A13FF
+- expected_values:
+    CX70_ETC_DSD_DEG: 67.72852
+  response: 7E80562091A8775

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221310
+test_cases:
+- expected_values:
+    CX70_EOT: -3.06
+  response: 7E8056213100E6E
+- expected_values:
+    CX70_EOT: 44.48
+  response: '7E8056213102100'
+- expected_values:
+    CX70_EOT: 85.43
+  response: 7E80562131030FF
+- expected_values:
+    CX70_EOT: 90.76
+  response: '7E8056213103314'

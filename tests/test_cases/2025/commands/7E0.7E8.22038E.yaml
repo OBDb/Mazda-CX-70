@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22038E
+test_cases:
+- expected_values:
+    CX70_EVAP_V: 1.415
+  response: 7E80562038E0587
+- expected_values:
+    CX70_EVAP_V: 1.535
+  response: 7E80562038E05FF
+- expected_values:
+    CX70_EVAP_V: 2.305
+  response: 7E80562038E0901
+- expected_values:
+    CX70_EVAP_V: 2.88
+  response: 7E80562038E0B40

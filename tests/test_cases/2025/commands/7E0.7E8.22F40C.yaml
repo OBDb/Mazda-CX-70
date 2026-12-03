@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F40C
+test_cases:
+- expected_values:
+    CX70_RPM: 0
+  response: 7E80562F40C0000
+- expected_values:
+    CX70_RPM: 831.75
+  response: 7E80562F40C0CFF
+- expected_values:
+    CX70_RPM: 2800.75
+  response: 7E80562F40C2BC3
