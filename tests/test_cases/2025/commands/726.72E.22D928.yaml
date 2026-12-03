@@ -1,0 +1,8 @@
+command_id: 726.72E.22D928
+test_cases:
+- expected_values:
+    CX70_TT_RL_726: -5
+  response: 72E0462D9282D
+- expected_values:
+    CX70_TT_RL_726: 37
+  response: 72E0462D92857

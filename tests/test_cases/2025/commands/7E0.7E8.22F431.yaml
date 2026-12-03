@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F431
+test_cases:
+- expected_values:
+    CX70_DIST_DTC_CLR: 67
+  response: 7E80562F4310043
+- expected_values:
+    CX70_DIST_DTC_CLR: 11771
+  response: 7E80562F4312DFB
+- expected_values:
+    CX70_DIST_DTC_CLR: 11817
+  response: 7E80562F4312E29
+- expected_values:
+    CX70_DIST_DTC_CLR: 13120
+  response: 7E80562F4313340

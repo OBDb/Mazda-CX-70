@@ -1,0 +1,14 @@
+command_id: 7E1.7E9.221E1C
+test_cases:
+- expected_values:
+    CX70_TRANS_T_V6: 1.25
+  response: 7E905621E1C0014
+- expected_values:
+    CX70_TRANS_T_V6: 15.9375
+  response: 7E905621E1C00FF
+- expected_values:
+    CX70_TRANS_T_V6: 32
+  response: 7E905621E1C0200
+- expected_values:
+    CX70_TRANS_T_V6: -6.5
+  response: 7E905621E1CFF98

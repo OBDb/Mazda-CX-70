@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F443
+test_cases:
+- expected_values:
+    CX70_ENG_LOAD_ACT: 0
+  response: 7E80562F4430000
+- expected_values:
+    CX70_ENG_LOAD_ACT: 84.31373
+  response: 7E80562F44300D7
+- expected_values:
+    CX70_ENG_LOAD_ACT: 105.88235
+  response: 7E80562F443010E

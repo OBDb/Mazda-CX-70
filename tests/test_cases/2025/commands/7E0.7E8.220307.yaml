@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220307
+test_cases:
+- expected_values:
+    CX70_FP_LD: 4.99878
+  response: '7E8056203070666'
+- expected_values:
+    CX70_FP_LD: 32.8125
+  response: 7E8056203072A00
+- expected_values:
+    CX70_FP_LD: 33.5907
+  response: 7E8056203072AFF
+- expected_values:
+    CX70_FP_LD: 95.00122
+  response: 7E805620307799A

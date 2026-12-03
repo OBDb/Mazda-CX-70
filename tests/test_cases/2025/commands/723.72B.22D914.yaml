@@ -1,0 +1,11 @@
+command_id: 723.72B.22D914
+test_cases:
+- expected_values:
+    CX70_HV_EV_BATT_SOC: 33.7
+  response: 72B0562D9140151
+- expected_values:
+    CX70_HV_EV_BATT_SOC: 51
+  response: 72B0562D91401FE
+- expected_values:
+    CX70_HV_EV_BATT_SOC: 51.3
+  response: 72B0562D9140201

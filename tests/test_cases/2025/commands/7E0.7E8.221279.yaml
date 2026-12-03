@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221279
+test_cases:
+- expected_values:
+    CX70_IAT_SENS_V: 0.2346
+  response: '7E8056212790030'
+- expected_values:
+    CX70_IAT_SENS_V: 0.51808
+  response: 7E805621279006A

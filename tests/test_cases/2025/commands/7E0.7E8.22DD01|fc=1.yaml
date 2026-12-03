@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22DD01|fc=1
+test_cases:
+- expected_values:
+    CX70_ODO: 40827
+  response: 7E80662DD01009F7B
+- expected_values:
+    CX70_ODO: 40948
+  response: 7E80662DD01009FF4
+- expected_values:
+    CX70_ODO: 40962
+  response: 7E80662DD0100A002
+- expected_values:
+    CX70_ODO: 55378
+  response: 7E80662DD0100D852

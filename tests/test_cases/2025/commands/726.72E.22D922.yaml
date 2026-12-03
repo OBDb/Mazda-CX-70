@@ -1,0 +1,8 @@
+command_id: 726.72E.22D922
+test_cases:
+- expected_values:
+    CX70_TP_FL_726: 33.8
+  response: 72E0462D922A9
+- expected_values:
+    CX70_TP_FL_726: 40.8
+  response: 72E0462D922CC

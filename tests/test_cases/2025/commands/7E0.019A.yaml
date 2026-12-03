@@ -1,0 +1,26 @@
+command_id: 7E0.019A
+test_cases:
+- expected_values:
+    EHEV_MODE: CSM
+    EHEV_MODE_SUP: 1
+    HEV_BATT_A: 16
+    HEV_BATT_A_SUP: 1
+    HEV_BATT_V: 43.60938
+    HEV_BATT_V_SUP: 1
+    HEV_MODE: CSM
+    HEV_MODE_SUP: 1
+  response: |-
+    7E81008419A0F000AE7
+    7E82100A00000000000
+- expected_values:
+    EHEV_MODE: CSM
+    EHEV_MODE_SUP: 1
+    HEV_BATT_A: -19.1
+    HEV_BATT_A_SUP: 1
+    HEV_BATT_V: 45.17188
+    HEV_BATT_V_SUP: 1
+    HEV_MODE: CSM
+    HEV_MODE_SUP: 1
+  response: |-
+    7E81008419A0F000B4B
+    7E821FF410000000000
